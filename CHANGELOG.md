@@ -1,5 +1,25 @@
 # Changelog
 
+### v1.17.1
+
+#### Bug fixes
+
+- Battery Min Cell Temp and Battery Max Cell Temp read any temperature below 0 C as a large positive number: a cell at -2 C showed about 6552 C. Both registers are signed and are now read that way. Systems whose cells never drop below freezing were never affected.
+- The grid safety trip delays (Overvoltage, Undervoltage, Overfrequency and Underfrequency Protection Time, all levels) and Battery Remaining Time read any value above 32767 as a negative number. A trip delay longer than 32.767 seconds now reads correctly, and so does a remaining time above that figure. All of these sensors are disabled by default.
+- The README stated the wrong entity counts: 111 sensors enabled of 188 total, where the real figures are 91 of 168. Both numbers are now checked against the register definitions by a test, so they cannot drift again.
+
+#### Upgrading from v1.17.0
+
+Nothing is added, renamed or removed, and no control behaviour changes, so dashboards and automations keep working untouched. Only the decoding of five sensor groups changes, and only for values that were being reported wrongly.
+
+One thing the fix cannot undo: a cell temperature that was already recorded wrongly stays in Home Assistant's long-term statistics, so a history graph of cell temperature may still show the old spike and keep its axis scaled to it. New readings are correct from the moment you upgrade.
+
+#### Testing
+
+Both decode fixes are covered by unit tests that assert the decoded value for a negative raw reading and for a raw value above 32767, in each of the shipped register definitions. Neither can be reproduced on the hardware available here, where the cells stay well above freezing and the grid safety delays are far below the 32767 ceiling, so both are unit-tested only rather than hardware-confirmed.
+
+---
+
 ### v1.17.0
 
 #### What's new

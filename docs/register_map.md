@@ -153,31 +153,31 @@ Sensors are polled at the interval shown. Entries marked **off** in the Default 
 |---------|-----|------|-------------|------|------|--------------|------|---------|
 | 0x1000 | `grid_regulation` | Grid Regulation | Active grid compliance standard or regulation profile | - | int16 | - | 60 s | off |
 | 0x100B | `ovp_l1` | Overvoltage Protection L1 | Over-voltage protection threshold, level 1 | V | int16 | x0.1 | 60 s | off |
-| 0x100C | `ovp_l1_time` | Overvoltage Protection L1 Time | Trip delay for over-voltage protection level 1 | ms | int16 | - | 60 s | off |
+| 0x100C | `ovp_l1_time` | Overvoltage Protection L1 Time | Trip delay for over-voltage protection level 1 | ms | uint16 | - | 60 s | off |
 | 0x101B | `ovp_l2` | Overvoltage Protection L2 | Over-voltage protection threshold, level 2 | V | int16 | x0.1 | 60 s | off |
-| 0x101C | `ovp_l2_time` | Overvoltage Protection L2 Time | Trip delay for over-voltage protection level 2 | ms | int16 | - | 60 s | off |
+| 0x101C | `ovp_l2_time` | Overvoltage Protection L2 Time | Trip delay for over-voltage protection level 2 | ms | uint16 | - | 60 s | off |
 | 0x101D | `ovp_l3` | Overvoltage Protection L3 | Over-voltage protection threshold, level 3 | V | int16 | x0.1 | 60 s | off |
-| 0x101E | `ovp_l3_time` | Overvoltage Protection L3 Time | Trip delay for over-voltage protection level 3 | ms | int16 | - | 60 s | off |
+| 0x101E | `ovp_l3_time` | Overvoltage Protection L3 Time | Trip delay for over-voltage protection level 3 | ms | uint16 | - | 60 s | off |
 | 0x100D | `ovp10` | Overvoltage Protection 10min | 10-minute average over-voltage protection threshold | V | int16 | x0.1 | 60 s | off |
-| 0x100E | `ovp10_time` | Overvoltage Protection 10min Time | Trip delay for 10-minute over-voltage protection | s | int16 | - | 60 s | off |
+| 0x100E | `ovp10_time` | Overvoltage Protection 10min Time | Trip delay for 10-minute over-voltage protection | s | uint16 | - | 60 s | off |
 | 0x100F | `uvp_l1` | Undervoltage Protection L1 | Under-voltage protection threshold, level 1 | V | int16 | x0.1 | 60 s | off |
-| 0x1010 | `uvp_l1_time` | Undervoltage Protection L1 Time | Trip delay for under-voltage protection level 1 | ms | int16 | - | 60 s | off |
+| 0x1010 | `uvp_l1_time` | Undervoltage Protection L1 Time | Trip delay for under-voltage protection level 1 | ms | uint16 | - | 60 s | off |
 | 0x1011 | `uvp_l2` | Undervoltage Protection L2 | Under-voltage protection threshold, level 2 | V | int16 | x0.1 | 60 s | off |
-| 0x1012 | `uvp_l2_time` | Undervoltage Protection L2 Time | Trip delay for under-voltage protection level 2 | ms | int16 | - | 60 s | off |
+| 0x1012 | `uvp_l2_time` | Undervoltage Protection L2 Time | Trip delay for under-voltage protection level 2 | ms | uint16 | - | 60 s | off |
 | 0x101F | `uvp_l3` | Undervoltage Protection L3 | Under-voltage protection threshold, level 3 | V | int16 | x0.1 | 60 s | off |
-| 0x1020 | `uvp_l3_time` | Undervoltage Protection L3 Time | Trip delay for under-voltage protection level 3 | ms | int16 | - | 60 s | off |
+| 0x1020 | `uvp_l3_time` | Undervoltage Protection L3 Time | Trip delay for under-voltage protection level 3 | ms | uint16 | - | 60 s | off |
 | 0x1013 | `ofp_l1` | Overfrequency Protection L1 | Over-frequency protection threshold, level 1 | Hz | int16 | x0.01 | 60 s | off |
-| 0x1014 | `ofp_l1_time` | Overfrequency Protection L1 Time | Trip delay for over-frequency protection level 1 | ms | int16 | - | 60 s | off |
+| 0x1014 | `ofp_l1_time` | Overfrequency Protection L1 Time | Trip delay for over-frequency protection level 1 | ms | uint16 | - | 60 s | off |
 | 0x1015 | `ofp_l2` | Overfrequency Protection L2 | Over-frequency protection threshold, level 2 | Hz | int16 | x0.01 | 60 s | off |
-| 0x1016 | `ofp_l2_time` | Overfrequency Protection L2 Time | Trip delay for over-frequency protection level 2 | ms | int16 | - | 60 s | off |
+| 0x1016 | `ofp_l2_time` | Overfrequency Protection L2 Time | Trip delay for over-frequency protection level 2 | ms | uint16 | - | 60 s | off |
 | 0x1021 | `ofp_l3` | Overfrequency Protection L3 | Over-frequency protection threshold, level 3 | Hz | int16 | x0.01 | 60 s | off |
-| 0x1022 | `ofp_l3_time` | Overfrequency Protection L3 Time | Trip delay for over-frequency protection level 3 | ms | int16 | - | 60 s | off |
+| 0x1022 | `ofp_l3_time` | Overfrequency Protection L3 Time | Trip delay for over-frequency protection level 3 | ms | uint16 | - | 60 s | off |
 | 0x1017 | `ufp_l1` | Underfrequency Protection L1 | Under-frequency protection threshold, level 1 | Hz | int16 | x0.01 | 60 s | off |
-| 0x1018 | `ufp_l1_time` | Underfrequency Protection L1 Time | Trip delay for under-frequency protection level 1 | ms | int16 | - | 60 s | off |
+| 0x1018 | `ufp_l1_time` | Underfrequency Protection L1 Time | Trip delay for under-frequency protection level 1 | ms | uint16 | - | 60 s | off |
 | 0x1019 | `ufp_l2` | Underfrequency Protection L2 | Under-frequency protection threshold, level 2 | Hz | int16 | x0.01 | 60 s | off |
-| 0x101A | `ufp_l2_time` | Underfrequency Protection L2 Time | Trip delay for under-frequency protection level 2 | ms | int16 | - | 60 s | off |
+| 0x101A | `ufp_l2_time` | Underfrequency Protection L2 Time | Trip delay for under-frequency protection level 2 | ms | uint16 | - | 60 s | off |
 | 0x1023 | `ufp_l3` | Underfrequency Protection L3 | Under-frequency protection threshold, level 3 | Hz | int16 | x0.01 | 60 s | off |
-| 0x1024 | `ufp_l3_time` | Underfrequency Protection L3 Time | Trip delay for under-frequency protection level 3 | ms | int16 | - | 60 s | off |
+| 0x1024 | `ufp_l3_time` | Underfrequency Protection L3 Time | Trip delay for under-frequency protection level 3 | ms | uint16 | - | 60 s | off |
 
 ### Battery
 
@@ -188,11 +188,11 @@ Sensors are polled at the interval shown. Entries marked **off** in the Default 
 | 0x0103 | `battery_status` | Battery Status | Battery status code reported by the BMS | - | int16 | - | 60 s | on |
 | 0x0100 | `battery_voltage` | Battery Voltage | Battery pack terminal voltage | V | int16 | x0.1 | 60 s | on |
 | 0x0101 | `battery_current` | Battery Current | Battery pack current; positive = discharging, negative = charging | A | int16 | x0.1 | 60 s | on |
-| 0x010D | `battery_min_cell_temp` | Battery Min Cell Temp | Lowest temperature across all battery cells | °C | uint16 | x0.1 | 10 s | on |
-| 0x0110 | `battery_max_cell_temp` | Battery Max Cell Temp | Highest temperature across all battery cells | °C | uint16 | x0.1 | 10 s | on |
+| 0x010D | `battery_min_cell_temp` | Battery Min Cell Temp | Lowest temperature across all battery cells | °C | int16 | x0.1 | 10 s | on |
+| 0x0110 | `battery_max_cell_temp` | Battery Max Cell Temp | Highest temperature across all battery cells | °C | int16 | x0.1 | 10 s | on |
 | 0x0111 | `battery_max_charge_current` | Battery Max Charge Current | Maximum charge current allowed by the BMS at present | A | uint16 | x0.1 | 10 s | on |
 | 0x0112 | `battery_max_discharge_current` | Battery Max Discharge Current | Maximum discharge current allowed by the BMS at present | A | uint16 | x0.1 | 10 s | on |
-| 0x0127 | `battery_remaining_time_raw` | Battery Remaining Time (raw) | BMS estimate of time to full charge or discharge | min | int16 | - | 60 s | off |
+| 0x0127 | `battery_remaining_time_raw` | Battery Remaining Time (raw) | BMS estimate of time to full charge or discharge | min | uint16 | - | 60 s | off |
 | 0x0128 | `battery_impl_charge_soc` | Battery Implementation Charge SoC | Charge SoC window reported by the BMS (rated SoC minus UPS reserve); not populated on every model | % | uint16 | x0.1 | 60 s | off |
 | 0x0129 | `battery_impl_discharge_soc` | Battery Implementation Discharge SoC | Discharge SoC window reported by the BMS (rated SoC minus UPS reserve); not populated on every model | % | uint16 | x0.1 | 60 s | off |
 | 0x012A | `battery_remaining_charge_soc` | Battery Remaining Charge SoC | SoC still available to charge (rated SoC minus remaining SoC); not populated on every model | % | uint16 | x0.1 | 60 s | off |
